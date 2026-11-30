@@ -1,6 +1,6 @@
                        GRP DECOMPILER 
                           
-                       Version 2.4.9.1
+                       Version 2.5.2
 
             The file extraction tool for GRP pseudo-archives by Popov Evgeniy Alekseyevich
 
@@ -15,17 +15,20 @@ Exit codes.
 
 0: The operation was successfully completed.
 1: The output path is empty.
-2: Can't open the input file.
-3: Can't create the output file.
-4: Can't read data!
-5: Can't write data!
-6: Can't allocate memory.
-7: The invalid format.
-8: The command-line arguments are invalid!
+2: The input file name is empty.
+3: The output file name is empty.
+4: Can't open the input file.
+5: Can't create the output file.
+6: Can't close the output file correctly.
+7: Can't read data!
+8: Can't write data!
+9: Can't allocate memory.
+10: The invalid format.
+11: The command-line arguments are invalid!
 
 License.
 
-This program is distributed under the GNU GENERAL PUBLIC LICENSE.
+This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms.
 
 The source code.
 
@@ -87,3 +90,5 @@ Version history.
 2.4.5-2.4.6: The file processing has been improved.
 2.4.7-2.4.9: The small changes.
 2.4.9.1: The documentation has been updated.
+2.5: The file processing has been improved.
+2.5.1-2.5.2: The small changes.
