@@ -1,6 +1,6 @@
                        GRP DECOMPILER 
                           
-                       Version 2.5.2
+                       Version 2.5.3
 
             The file extraction tool for GRP pseudo-archives by Popov Evgeniy Alekseyevich
 
@@ -91,4 +91,4 @@ Version history.
 2.4.7-2.4.9: The small changes.
 2.4.9.1: The documentation has been updated.
 2.5: The file processing has been improved.
-2.5.1-2.5.2: The small changes.
+2.5.1-2.5.3: The small changes.
